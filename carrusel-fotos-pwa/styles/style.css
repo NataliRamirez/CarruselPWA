@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f5f1e8;
+}
+
+#background-blur {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background-size: cover;
+    background-position: center;
+    filter: blur(25px) brightness(0.6);
+    transition: background-image 1s ease;
+}
+
+#card-fotos {
+    width: 90%;
+    height: 90vh;
+    margin: auto;
+    background: white;
+    border-radius: 30px;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+#image-container {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 20px;
+    transition: opacity 0.5s ease;
+}
+
+.fade {
+    opacity: 0;
+}
+
+.fade.show {
+    opacity: 1;
+}
+
+#auth-btn {
+    background: black;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 50px;
+    cursor: pointer;
+    border: none;
+}
+
+@media (min-width: 768px) {
+
+    #card-fotos {
+        width: 80%;
+        height: 85vh;
+        padding: 30px;
+    }
+
+    #image-container {
+        height: 100%;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    #auth-btn {
+        font-size: 16px;
+        padding: 16px 40px;
+    }
+}
+
+@media (min-width: 1024px) {
+
+    #card-fotos {
+        width: 60%;
+        height: 85vh;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    #image-container {
+        max-height: 600px;
+    }
+}
+
+@media (min-width: 1440px) {
+
+    #card-fotos {
+        width: 50%;
+        max-width: 900px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    #image-container {
+        max-height: 700px;
+    }
+}
